@@ -1,0 +1,13 @@
+# Course originals (kept locally, not published)
+Original Project/
+original project/
+
+# Source data (download from Kaggle; sales.csv is ~517 MB)
+data/*.csv
+*.csv
+
+# Editors / OS
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
